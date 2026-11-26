@@ -18,7 +18,7 @@ Then connect it from the Connectors tab and sign in with Battle.net, or choose t
 
 ## What's inside
 
-- The connection to Questmate at `https://questmate.bisceanu.games/mcp`, with Battle.net sign-in.
+- The connection to Questmate at `https://questmate.games/mcp`, with Battle.net sign-in.
 - Skills that walk through common goals: planning a play session, completing a zone, preparing for a dungeon, choosing gear, levelling a profession, taming a hunter pet, and following a guide.
 
 ## Links

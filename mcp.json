@@ -3,7 +3,7 @@
   "mcpServers": {
     "forever-questmate": {
       "type": "streamable-http",
-      "url": "https://questmate.bisceanu.games/mcp",
+      "url": "https://questmate.games/mcp",
       "extensions": {
         "com.openai": {
           "auth": {
