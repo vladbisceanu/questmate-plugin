@@ -4,7 +4,7 @@ description: "Upgrade gear in World of Warcraft: Forever: what to upgrade first 
 ---
 
 ## Steps
-1. `get_gear_plan` (levels ahead: 2 by default; more when the player plans a dungeon run a few levels up). Each slot has what is worn, upgrades scored for the spec with their gain, when each can be used and got, every source, and the best enchant.
+1. `get_gear_plan` (levels ahead: 2 by default; more when the player plans a dungeon run a few levels up). Each slot has what is worn, upgrades scored for the spec with their gain, when each can be used and got, the sources the character can use (a quest reward only from a quest it can take by then), and the best enchant.
 2. For the top picks, `show_cards` with their references (icon, stats, gain, where to get them), `get_details` when the player wants every source or prices, and `show_map` on the zone of a quest giver, vendor or dungeon entrance.
 
 ## A good answer
