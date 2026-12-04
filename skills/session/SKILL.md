@@ -14,6 +14,6 @@ description: "Plan a play session in World of Warcraft: Forever: what to do in t
 ## A good answer
 - An ordered route: training, pick-ups grouped by where givers stand, objectives with coordinates, turn-ins, where to sell and repair.
 - Says which steps depend on what the data cannot see: bags, objective progress, abilities already trained.
-- Gives levels or gold gained only when the data supports it.
+- Gives levels or gold gained only with a source for the figure.
 
-The player's own words come first: when they ask for something different from these steps, do what they ask.
+The player's own words come first: when they ask for something different from these steps, do what they ask. Questmate is one source: for anything it lacks, search the web as you would without it.

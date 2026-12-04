@@ -23,7 +23,7 @@ Then connect it from the Connectors tab and sign in with Battle.net, or choose t
 
 ## Links
 
-- Website: https://questmate.bisceanu.games
-- Privacy: https://questmate.bisceanu.games/privacy/
-- Terms: https://questmate.bisceanu.games/terms/
-- Support: https://questmate.bisceanu.games/support/ or hello@bisceanu.games
+- Website: https://questmate.games
+- Privacy: https://questmate.games/privacy/
+- Terms: https://questmate.games/terms/
+- Support: https://questmate.games/support/ or hello@bisceanu.games

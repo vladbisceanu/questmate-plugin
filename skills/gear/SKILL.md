@@ -13,4 +13,4 @@ description: "Upgrade gear in World of Warcraft: Forever: what to upgrade first 
 - Enchants worth buying at this level, if any.
 - Said once: Blizzard shows only what is worn, so an upgrade may already be in the bags; the weights are ForeverDB's for the spec (assumed when the character has no talent points yet).
 
-The player's own words come first: when they ask for something different from these steps, do what they ask.
+The player's own words come first: when they ask for something different from these steps, do what they ask. Questmate is one source: for anything it lacks, search the web as you would without it.

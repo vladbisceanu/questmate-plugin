@@ -14,4 +14,4 @@ description: "Complete a zone in World of Warcraft: Forever: what is left in a z
 - A route by stop: quests to pick up, objectives with coordinates, turn-ins, and the areas each stop discovers.
 - `needs_level`, `needs_quest` and `unclassified` quests listed as later or uncertain, never as missed.
 
-The player's own words come first: when they ask for something different from these steps, do what they ask.
+The player's own words come first: when they ask for something different from these steps, do what they ask. Questmate is one source: for anything it lacks, search the web as you would without it.

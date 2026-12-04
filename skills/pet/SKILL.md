@@ -14,4 +14,4 @@ description: "Tame a hunter pet in World of Warcraft: Forever: which beast to ta
 - What it eats and the nearest food vendor: `find` with `need` "pet_food" and its family.
 - Blizzard does not show the hunter's current pet: ask before comparing with it.
 
-The player's own words come first: when they ask for something different from these steps, do what they ask.
+The player's own words come first: when they ask for something different from these steps, do what they ask. Questmate is one source: for anything it lacks, search the web as you would without it.

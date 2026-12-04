@@ -18,4 +18,4 @@ description: "Follow a guide in World of Warcraft: Forever: make a guide the pla
 - What the guide covers beyond talents (priorities, rotation, gear) and that you will read it from its link when that comes up: the server keeps the link, not the guide's text.
 - Said once: a guide written for another version of the game (Classic, retail) may name talents Forever changed; the server's check catches talents that do not exist here.
 
-The player's own words come first: when they ask for something different from these steps, do what they ask.
+The player's own words come first: when they ask for something different from these steps, do what they ask. Questmate is one source: for anything it lacks, search the web as you would without it.

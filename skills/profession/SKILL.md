@@ -14,4 +14,4 @@ description: "Level a profession in World of Warcraft: Forever: the cheapest way
 - The nearest trainer, and when the next rank must be trained (`assumptions`).
 - Skill-up chances follow the Classic rule; thresholds marked as Classic data are named as such.
 
-The player's own words come first: when they ask for something different from these steps, do what they ask.
+The player's own words come first: when they ask for something different from these steps, do what they ask. Questmate is one source: for anything it lacks, search the web as you would without it.
