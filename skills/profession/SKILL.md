@@ -13,5 +13,6 @@ description: "Level a profession in World of Warcraft: Forever: the cheapest way
 - The shopping list with each item's source and the total, against `gold`; when short, the amount missing and which steps to do first.
 - The nearest trainer, and when the next rank must be trained (`assumptions`).
 - Skill-up chances follow the Classic rule; thresholds marked as Classic data are named as such.
+- The plan uses only ways to learn that players saw in Forever. A recipe `get_professions` marks `notSeen` may not be learnable there: say why, and never put it in a plan.
 
 The player's own words come first: when they ask for something different from these steps, do what they ask. Questmate is one source: for anything it lacks, search the web as you would without it.
