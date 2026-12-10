@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "forever-questmate",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "A friendly guide for World of Warcraft: Forever: knows your character, quests, talents, gear and dungeons, and coaches you through what to do next.",
   "author": {"name": "Bisceanu Games", "email": "hello@bisceanu.games", "url": "https://questmate.games"},
   "homepage": "https://questmate.games",

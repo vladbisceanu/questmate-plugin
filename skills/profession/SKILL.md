@@ -4,7 +4,7 @@ description: "Level a profession in World of Warcraft: Forever: the cheapest way
 ---
 
 ## Steps
-1. `get_profession_plan` with the profession and the player's target skill; without a target it plans to the current rank's cap.
+1. `get_profession_plan` with the profession and the player's target skill; without a target it plans to the current rank's cap. A profession the character has not learned is planned from 1, after Apprentice; `assumptions` says so, and whether one of two primary professions must be dropped for it.
 2. If `stuckAt` is set: `get_professions` with the profession and `known: "unknown"` for recipes that drop or come from quests past that skill.
 3. Gathering professions (Skinning, Mining, Herbalism) and Fishing have no plan: level them by gathering in zones that fit the character's level and skill.
 
