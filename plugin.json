@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "forever-questmate",
-  "version": "1.2.4",
+  "version": "1.2.5",
   "description": "A friendly guide for World of Warcraft: Forever: knows your character, quests, talents, gear and dungeons, and coaches you through what to do next.",
   "author": {"name": "Bisceanu Games", "email": "hello@bisceanu.games", "url": "https://questmate.games"},
   "homepage": "https://questmate.games",
@@ -13,7 +13,7 @@
       "interface": {
         "displayName": "Forever Questmate",
         "shortDescription": "Your guide for WoW: Forever",
-        "longDescription": "Forever Questmate is a friend for your World of Warcraft: Forever adventure. Ask where to go next, what a quest wants, which talents to take, what gear to chase, which dungeons suit your level, or how your last play session went, and it answers from your character: its level, gear, quest log, talents, professions and reputation, read from Blizzard's World of Warcraft API, with game data from ForeverDB.net.\n\nLook up any character by name without signing in. Sign in with Battle.net to use your own characters without naming them, keep a history of your play sessions, and save how you like to be coached (your focus, a guide you follow, the talent build you want). It can draw your character sheet, quest log, talent trees, dungeons and maps in the chat, and give a talent build as the game's import code.\n\nIt reads; it never changes anything in your game or account. It does not see your bags or bank, and it says so rather than guessing. Not made or endorsed by Blizzard Entertainment.",
+        "longDescription": "Forever Questmate is a friend for your World of Warcraft: Forever adventure. Ask where to go next, what a quest wants, which talents to take, what gear to chase, which dungeons suit your level, or how your last play session went, and it answers from your character: its level, gear, quest log, talents, professions and reputation, read from Blizzard's World of Warcraft API, with game data from ForeverDB.net.\n\nLook up any character by name without signing in. Ask about quests, NPCs, trainers, items and class abilities without signing in or naming a character. Sign in with Battle.net to use your own characters without naming them, keep a history of your play sessions, and save how you like to be coached (your focus, a guide you follow, the talent build you want). It can draw your character sheet, quest log, talent trees, dungeons and maps in the chat, and give a talent build as the game's import code.\n\nIt reads; it never changes anything in your game or account. It does not see your bags or bank, and it says so rather than guessing. Not made or endorsed by Blizzard Entertainment.",
         "developerName": "Bisceanu Games",
         "category": "Entertainment",
         "capabilities": ["Look up WoW: Forever characters", "Plan quests and routes", "Suggest talents and gear", "Track play sessions", "Draw character pages and maps"],
